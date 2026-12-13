@@ -1,4 +1,4 @@
-# DiDiR2 - Direct Drive Robot 2
+# DiDiR2 - DIrect DrIve Robot 2
 
 No reduction, no gears, no backlash, no friction, no wear, no complexity, ... Just drive!
 
@@ -10,7 +10,6 @@ Less mechanical complexity means less failures.
 DiDiR2 v2 has 2 direct drive BLDC motors.
 
 DiDiR2 v4 has 4 direct drive BLDC motors: 2 for locomotion, 2 for arms.
-
 
 ## Project inception and location
 
@@ -25,6 +24,14 @@ Town: **Cugir**, country: **Romania**.
 Prices are specific to my region (Cugir, Romania). I have not searched for better prices from distant stores. Prices do not include shipping (because I purchased the materials from nearby stores and the shipping was free).
 
 Will be updated ...
+
+| Material     | Quantity | Unit |Price per unit (EURO)| Total price | Where to buy|
+| ----------- | --------- | --- | ------- | ----- | -------- | ------ |
+BLDC motor Nine Continents RH212 | 2         | pcs |  250    | 500   | internet |
+ODrive 3.6    | 1         | pcs |  270    | 270   | internet |
+Arduino Mega  | 1         | pcs |  25     | 25    | internet |
+Accelerometer | 1         | pcs |  25     | 25    | internet |
+
 
 ## Tools
 
