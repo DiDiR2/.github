@@ -31,6 +31,7 @@ BLDC motor Nine Continents RH212 | 2         | pcs |  250    | 500   | internet 
 ODrive 3.6    | 1         | pcs |  270    | 270   | internet |
 Arduino Mega  | 1         | pcs |  25     | 25    | internet |
 Accelerometer | 1         | pcs |  25     | 25    | internet |
+wheel 24"     | 2         | pcs | 50      | 100   | internet |
 
 
 ## Tools
