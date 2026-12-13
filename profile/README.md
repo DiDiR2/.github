@@ -26,7 +26,7 @@ Prices are specific to my region (Cugir, Romania). I have not searched for bette
 Will be updated ...
 
 | Material     | Quantity | Unit |Price per unit (EURO)| Total price | Where to buy|
-| ----------- | --------- | --- | ------- | ----- | -------- | ------ |
+| ----------- | --------- | --- | ---------------------| ----------- | ----------- |
 BLDC motor Nine Continents RH212 | 2         | pcs |  250    | 500   | internet |
 ODrive 3.6    | 1         | pcs |  270    | 270   | internet |
 Arduino Mega  | 1         | pcs |  25     | 25    | internet |
