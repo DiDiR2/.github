@@ -9,8 +9,7 @@ Less mechanical complexity means less failures.
 
 DiDiR2 v2 has 2 direct drive BLDC motors.
 
-DiDiR2 v3 has 4 direct drive BLDC motors: 2 for locomotion, 2 for arms.
-
+DiDiR2 v4 has 4 direct drive BLDC motors: 2 for locomotion, 2 for arms.
 
 
 ## Project inception and location
@@ -19,7 +18,7 @@ Town: **Cugir**, country: **Romania**.
 
 ## CAD files
 
-[Solar Bear Vehicle CAD](https://github.com/didir2/cad)
+[DiDiR2 CAD](https://github.com/didir2/cad)
 
 ## Materials and prices
 
