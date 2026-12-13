@@ -5,7 +5,7 @@ No reduction, no gears, no backlash, no friction, no wear, no complexity, ... Ju
 The idea is to build the simplest mechanical robots and then try to do with them as many things as possible.
 Less mechanical complexity means less failures.
 
-![DiDiR2](https://github.com/DiDiR2/cad/blob/main/v3/pictures/didir2.png)
+![DiDiR2](https://github.com/DiDiR2/main/pictures/didir2.png)
 
 DiDiR2 v2 has 2 direct drive BLDC motors.
 
