@@ -33,6 +33,7 @@ Arduino Mega  | 1         | pcs |  25     | 25    | internet |
 Accelerometer | 1         | pcs |  25     | 25    | internet |
 wheel 24"     | 2         | pcs | 50      | 100   | internet |
 tube 1"       | 50        | cm  | 5       | 5     | local store|
+tube 30x20x2  | 60        | cm  | 5       | 5     | local store|
 dumbbel 2.5kg | 2         | pcs | 10      | 20    | local store |   
 wires         | many      | m   | ?       | ?     | internet |
 screws, nuts  | several   | pcs | ?       | ?     | internet |
